@@ -124,7 +124,7 @@ The tracker reconstructs equity curves from on-chain fills and maintains a rolli
 **Windows:**
 
 ```bash
-git clone https://github.com/user/Crypto-Whale-Tracker.git
+git clone https://github.com/joaovitorliguori1992/Crypto-Whale-Tracker.git
 cd Crypto-Whale-Tracker
 run.bat
 ```
@@ -132,7 +132,7 @@ run.bat
 **Linux / macOS:**
 
 ```bash
-git clone https://github.com/user/Crypto-Whale-Tracker.git
+git clone https://github.com/joaovitorliguori1992/Crypto-Whale-Tracker.git
 cd Crypto-Whale-Tracker
 chmod +x run.sh
 ./run.sh
